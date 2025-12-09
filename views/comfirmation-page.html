@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@200;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>My Projects</title>
+</head>
+<header>
+    <div class="top-bar">
+        <div class="logo"><i class="fas fa-bicycle"></i></div>
+        <a href="profile.html" class="user-icon"><i class="far fa-user-circle" style="font-size:24px;"></i></a>
+    </div>
+    <nav class="nav-bar">
+        <a href="booking-page.html">Booking</a>
+        <a href="about.html">About</a>
+        <a href="/auth/logout">Logout</a>
+    </nav>
+</header>
+<div class="container confirm-box">
+    <div class="check-icon">
+        <i class="fas fa-check"></i>
+    </div>
+    <h1 class="serif-font">Booking Confirmed!</h1>
+    <p style="color:#ccc; margin-top:10px;">Thank you, <span data-user-name>Guest</span>! Your adventure is ready.</p>
+
+    <div class="receipt">
+        <p><strong>Tour Name:</strong> <span data-booking-tour></span></p>
+        <br>
+        <p><strong>Party Size:</strong> <span data-booking-party></span> people</p>
+        <br>
+        <p><strong>Location:</strong> <span data-booking-location></span></p>
+        <br>
+        <p><strong>Duration:</strong> <span data-booking-duration></span></p>
+        <br>
+        <p><strong>Status:</strong> <span data-booking-status style="color: var(--primary-yellow);">Confirmed</span></p>
+
+        <div class="action-buttons">
+            <button class="btn-yellow" onclick="window.location.href='profile.html'">View My Bookings</button>
+            <button class="btn-yellow" onclick="window.location.href='booking-page.html'">Book Another Tour</button>
+            <button class="btn-yellow" onclick="window.location.href='about.html'">Return Home</button>
+        </div>
+    </div>
+
+    <p style="font-size: 0.8rem; color: #aaa; margin-top: 20px;">A confirmation email has been sent to you.</p>
+</div>
+
+<script src="confirmation.js"></script>

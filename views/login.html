@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Pedal Pittsburgh Tours</title>
+  <link rel="stylesheet" href="style2.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo"><i class="fas fa-bicycle"></i></div>
+    <div class="user-icon"><i class="far fa-user-circle" style="font-size:24px;"></i></div>
+  </div>
+  <nav class="nav-bar">
+    <a href="booking-page.html">Booking</a>
+    <a href="about.html">About</a>
+    <a href="#">Help</a>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="login-container">
+    <h1>Login</h1>
+
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+      </div>
+
+      <button type="submit">Login</button>
+    </form>
+
+    <p class="signup-link">Don't have an account? <a href="signup.html">Sign up here</a></p>
+  </div>
+</main>
+
+<script src="auth.js"></script>
+</body>
+</html>

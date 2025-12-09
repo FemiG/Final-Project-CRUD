@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@200;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>My Projects</title>
+</head>
+<header>
+    <div class="top-bar">
+        <div class="logo"><i class="fas fa-bicycle"></i></div>
+        <a href="profile.html" class="user-icon"><i class="far fa-user-circle" style="font-size:24px;"></i></a>
+    </div>
+    <nav class="nav-bar">
+        <a href="booking-page.html"><b>Booking</b></a>
+        <a href="about.html">About</a>
+        <a href="/auth/logout">Logout</a>
+        <a href="Help.html">Help</a>
+    </nav>
+</header>
+<body>
+    <div class="container">
+    <div class="listing-layout">
+        <aside class="sidebar">
+            <div style="position: relative; margin-bottom: 20px;">
+                <input type="text" id="searchInput" placeholder="Search tours..." style="width: 100%; padding: 10px; border-radius: 20px; border: none; background: #e0e0e0;">
+                    <span style="position: absolute; right: 15px; top: 10px; cursor: pointer; color: #666;">&times;</span>
+            </div>
+            <div class="filter-item">Destination <i class="fas fa-caret-down"></i></div>
+            <div class="filter-item">Active Type <i class="fas fa-caret-down"></i></div>
+            <div class="filter-item">Duration <i class="fas fa-caret-down"></i></div>
+            <div class="filter-item">Time of Day <i class="fas fa-caret-down"></i></div>
+            <div class="filter-item">Interests <i class="fas fa-caret-down"></i></div>
+            <div class="filter-item">Price <i class="fas fa-caret-down"></i></div>
+        </aside>
+
+        <main class="card-grid">
+            
+        </main>
+    </div>
+</div>
+
+<script src="tours.js"></script>
+<script src="role-checker.js"></script>
+<script src="SearchBar.js"></script>
+</body>

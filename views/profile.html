@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - Pedal Pittsburgh Tours</title>
+  <link rel="stylesheet" href="style2.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo"><i class="fas fa-bicycle"></i></div>
+    <a href="profile.html" class="user-icon"><i class="far fa-user-circle" style="font-size:24px;"></i></a>
+  </div>
+  <nav class="nav-bar">
+    <a href="booking-page.html">Booking</a>
+    <a href="about.html">About</a>
+    <a href="/auth/logout">Logout</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>My Profile</h1>
+
+  <div class="profile-section">
+    <h2>Account Information</h2>
+    <p><strong>Name:</strong> <span data-user-name></span></p>
+    <p><strong>Email:</strong> <span data-user-email></span></p>
+    <p><strong>Role:</strong> <span data-user-role></span></p>
+  </div>
+
+  <div class="profile-section">
+    <h2>My Bookings</h2>
+    <div id="bookings-container"></div>
+  </div>
+</main>
+
+<script src="profile.js"></script>
+<script src="role-checker.js"></script>
+</body>
+</html>

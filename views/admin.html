@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Pedal Pittsburgh Tours</title>
+  <link rel="stylesheet" href="style2.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo"><i class="fas fa-bicycle"></i></div>
+    <a href="profile.html" class="user-icon"><i class="far fa-user-circle" style="font-size:24px;"></i></a>
+  </div>
+  <nav class="nav-bar">
+    <a href="booking-page.html">Booking</a>
+    <a href="about.html">About</a>
+    <a href="/auth/logout">Logout</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Admin Dashboard</h1>
+
+  <!-- Tour Management Section -->
+  <div class="profile-section">
+    <h2>Manage Tours</h2>
+
+    <button id="showAddTourForm" class="btn-yellow" style="width: auto; margin-bottom: 20px;">
+      <i class="fas fa-plus"></i> Add New Tour
+    </button>
+
+    <div id="addTourForm" style="display: none; background: #2a3a3d; padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+      <h3>Add New Tour</h3>
+      <form id="tourForm">
+        <input type="text" id="tourTitle" name="title" placeholder="Tour Title" required>
+        <textarea id="tourDescription" name="description" placeholder="Tour Description" rows="3"></textarea>
+        <input type="text" id="tourLocation" name="location" placeholder="Location" required>
+        <input type="number" id="tourPrice" name="price" placeholder="Price" step="0.01" required>
+        <input type="text" id="tourDuration" name="duration" placeholder="Duration (e.g., 2 hours)">
+        <input type="number" id="tourCapacity" name="capacity" placeholder="Capacity" min="1">
+
+        <div style="display: flex; gap: 10px; margin-top: 10px;">
+          <button type="submit" class="btn-yellow" style="width: auto;">Create Tour</button>
+          <button type="button" id="cancelAddTour" class="btn-yellow" style="width: auto; background: #666;">Cancel</button>
+        </div>
+      </form>
+    </div>
+
+    
+    <div id="adminToursList"></div>
+  </div>
+
+  
+  <div class="profile-section">
+    <h2>Manage Users</h2>
+    <div id="adminUsersList"></div>
+  </div>
+
+  
+  <div class="profile-section">
+    <h2>All Bookings</h2>
+    <div id="adminBookingsList"></div>
+  </div>
+</main>
+
+<script src="admin.js"></script>
+<script src="role-checker.js"></script>
+</body>
+</html>

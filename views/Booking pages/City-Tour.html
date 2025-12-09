@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Booking</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: #2c3e50; /* Dark background per screenshot context */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        /* Main Card Container */
+        .card {
+            display: flex;
+            width: 900px;
+            background-color: #e0f2f1; /* Light mint/blue color from image */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            overflow: hidden;
+            border-radius: 4px;
+        }
+
+        /* 1. Left Section: Image */
+        .card-image {
+            flex: 1.2;
+            background-image: url('https://images.unsplash.com/photo-1532186651327-6ac23687d078?q=80&w=1000&auto=format&fit=crop'); /* Placeholder Pittsburgh image */
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* 2. Middle Section: Info */
+        .card-info {
+            flex: 1.5;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card-info h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #000;
+            margin-bottom: 5px;
+        }
+
+        .rating {
+            color: #000;
+            font-weight: bold;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+        }
+
+        .description-label {
+            font-weight: 800;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .description-text {
+            font-size: 0.95rem;
+            line-height: 1.4;
+            color: #333;
+            margin-bottom: 20px;
+            /* Truncate text logic */
+            display: -webkit-box;
+            -webkit-line-clamp: 4;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .details-grid {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 10px;
+            font-size: 0.95rem;
+        }
+
+        .label { font-weight: 500; color: #555; }
+        .value { font-weight: 800; color: #000; }
+
+        /* 3. Right Section: Booking Form */
+        .card-booking {
+            flex: 1.2;
+            background-color: #000;
+            color: #fff;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+
+        .input-group select, .input-group input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 20px; /* Rounded inputs */
+            border: none;
+            background-color: #e0e0e0;
+            outline: none;
+        }
+
+        button.confirm-btn {
+            background-color: #ffcc00; /* Bright yellow */
+            color: #000;
+            border: none;
+            padding: 12px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+            font-size: 1rem;
+            transition: background 0.3s;
+        }
+
+        button.confirm-btn:hover {
+            background-color: #e6b800;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="card-image"></div>
+
+        <div class="card-info">
+            <h1 id="tour-title">Loading...</h1>
+            <div class="rating">★★★★★ (250 reviews)</div>
+            
+            <div>
+                <span class="description-label">Description:</span>
+                <p id="tour-desc" class="description-text">
+                    Loading description...
+                </p>
+            </div>
+
+            <div class="details-grid">
+                <div class="label">Duration:</div>
+                <div class="value" id="tour-duration">--</div>
+
+                <div class="label">Location:</div>
+                <div class="value" id="tour-location">--</div>
+
+                <div class="label">Difficulty:</div>
+                <div class="value">Medium</div> <div class="label">Price:</div>
+                <div class="value" id="tour-price">--</div>
+            </div>
+        </div>
+
+        <div class="card-booking">
+            <div class="input-group">
+                <label>Date</label>
+                <input type="date" />
+            </div>
+            
+            <div class="input-group">
+                <label>Time</label>
+                <select>
+                    <option>10:00 AM</option>
+                    <option>02:00 PM</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Number of Riders</label>
+                <input type="number" id="rider-count" min="1" max="10" value="1" />
+            </div>
+
+            <button class="confirm-btn">Confirm</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
